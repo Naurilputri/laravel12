@@ -2,6 +2,6 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/about', function () {
-    return "Halaman About";
+Route::get('/login', function () {
+    return "Halaman Login";
 });
